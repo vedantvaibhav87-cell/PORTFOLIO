@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vedant Vaibhav | Computer science student and developer</title>
+<meta name="description" content="Portfolio of Vedant Vaibhav, B.Tech CSE student at MRIIRS: web apps, C++ games and writing.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef1f8;--ink:#171c45;--soft:#4c5378;--line:#c9cfe4;--accent:#3b3fd1;--food:#c2410c}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#121533;--ink:#eceeff;--soft:#b0b5da;--line:#31376a;--accent:#a3a8ff;--food:#ffa25c}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:18px/1.6 "Source Sans 3",system-ui,sans-serif}
+.wrap{max-width:960px;margin:auto;padding:0 24px}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+h1{font-size:clamp(3rem,10vw,5.5rem)}
+h2{font-size:2rem;margin-bottom:24px}
+h3{font-size:1.35rem;margin-bottom:6px}
+a{color:var(--accent);font-weight:600}
+a:focus-visible{outline:3px solid var(--food);outline-offset:3px}
+nav{display:flex;gap:24px;flex-wrap:wrap;padding-top:24px;padding-bottom:24px}
+header{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center;padding-top:40px;padding-bottom:64px}
+header p{color:var(--soft);font-size:1.2rem;margin:20px 0;max-width:34em}
+.links{display:flex;gap:20px;flex-wrap:wrap}
+canvas{width:100%;max-width:320px;aspect-ratio:1;border:2px solid var(--ink);border-radius:8px;touch-action:none}
+figcaption{color:var(--soft);font-size:.95rem}
+section{border-top:2px solid var(--line);padding-top:48px;padding-bottom:48px}
+.row{display:grid;grid-template-columns:1fr 2fr;gap:12px 32px;margin-bottom:32px}
+.row p,.row ul{color:var(--soft)}
+ul{padding-left:20px}
+footer{padding-top:32px;padding-bottom:40px}
+@media(max-width:700px){header,.row{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav class="wrap" aria-label="Sections"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">Education and more</a><a href="#contact">Contact</a></nav>
+
+<header class="wrap">
+  <div>
+    <h1>Vedant Vaibhav</h1>
+    <p>I’m a computer science student who builds web apps, writes C++ and creates fantasy worlds.</p>
+    <div class="links">
+      <a href="https://github.com/vedantvaibhav87-cell">GitHub</a>
+      <a href="https://www.linkedin.com/in/vedant-vaibhav-547a18395/">LinkedIn</a>
+      <a href="mailto:vedantvaibhav87@gmail.com">Email me</a>
+    </div>
+  </div>
+  <figure>
+    <canvas id="game" width="320" height="320" tabindex="0" aria-label="Snake game. Use arrow keys or swipe to steer."></canvas>
+    <figcaption>Take over the snake: click, then use arrow keys, or swipe. Eaten: <span id="score">0</span></figcaption>
+  </figure>
+</header>
+
+<main class="wrap">
+<section id="projects">
+  <h2>Projects</h2>
+  <article class="row">
+    <div><h3>Pierats Fullstack</h3><a href="https://pierats-fullstack.vercel.app/">Open live demo</a></div>
+    <p>A full-stack web application with a responsive frontend and backend integration, deployed on Vercel. Built with React, Node.js and Express.js.</p>
+  </article>
+  <article class="row">
+    <div><h3>Terminal Snake game engine</h3><a href="https://github.com/vedantvaibhav87-cell">See my GitHub</a></div>
+    <p>A C++ terminal game built with object-oriented design during a virtual internship at Codtech IT Solutions, documented in a 120-page technical report on its engineering and rendering logic.</p>
+  </article>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="row"><h3>Languages</h3><p>C, C++, Python, JavaScript, MATLAB</p></div>
+  <div class="row"><h3>Frontend</h3><p>React, HTML, CSS, Streamlit</p></div>
+  <div class="row"><h3>Backend</h3><p>Node.js, Express.js, FastAPI, WebSockets, Pandas</p></div>
+  <div class="row"><h3>Machine learning and quantum</h3><p>FinBERT NLP, Qiskit</p></div>
+  <div class="row"><h3>Tools</h3><p>Git, GitHub, VS Code, Google Colab</p></div>
+</section>
+
+<section id="about">
+  <h2>Education and more</h2>
+  <div class="row"><h3>Education</h3><p>B.Tech in Computer Science and Engineering, Manav Rachna International Institute of Research and Studies, 2025 to 2029. CGPA 7.6/10. Coursework in data structures, algorithms and object-oriented programming.</p></div>
+  <div class="row"><h3>Problem solving</h3><p>I implement trees, linked lists, stacks, queues and sorting algorithms from scratch in C, C++ and Python. Find me on <a href="https://leetcode.com/u/bIqsdvNniR/">LeetCode</a> and on CodeChef as vedant_vaibhav.</p></div>
+  <div class="row"><h3>Talks</h3><p>Binary search tree operations in C (flip class), plus real-time graphics rendering engines and global gaming market metrics.</p></div>
+  <div class="row"><h3>DEVAYUGA</h3><p>Since 2026 I’ve been writing an original Indian dark fantasy web novel and manga series, with lore for the Surya-Vansh and Chandra-Vansh kingdoms.</p></div>
+  <div class="row"><h3>Character design</h3><p>Reference sheets and prompt specifications for 2D anime-style character models and T-pose anatomy sketches.</p></div>
+</section>
+</main>
+
+<footer class="wrap" id="contact">
+  <h2>Contact</h2>
+  <p>Write to <a href="mailto:vedantvaibhav87@gmail.com">vedantvaibhav87@gmail.com</a>.</p>
+</footer>
+
+<script>
+const c=document.getElementById('game'),x=c.getContext('2d'),N=16,S=20;
+let snake=[[5,8],[4,8],[3,8]],dir=[1,0],next=dir,food=[11,8],manual=false,score=0,start;
+const hit=(a,b)=>snake.some(p=>p[0]===a&&p[1]===b);
+const wrap=v=>(v+N)%N;
+function steer(d){if(d[0]!==-dir[0]||d[1]!==-dir[1]){next=d;manual=true}}
+function auto(){
+  const opts=[[1,0],[-1,0],[0,1],[0,-1]].filter(d=>!hit(wrap(snake[0][0]+d[0]),wrap(snake[0][1]+d[1])));
+  const far=d=>Math.abs(wrap(snake[0][0]+d[0])-food[0])+Math.abs(wrap(snake[0][1]+d[1])-food[1]);
+  return opts.sort((a,b)=>far(a)-far(b))[0]||dir;
+}
+function reset(){snake=[[5,8],[4,8],[3,8]];dir=next=[1,0];score=0;manual=false}
+function draw(){
+  const css=getComputedStyle(document.documentElement);
+  x.clearRect(0,0,320,320);
+  x.fillStyle=css.getPropertyValue('--food');x.fillRect(food[0]*S+3,food[1]*S+3,14,14);
+  x.fillStyle=css.getPropertyValue('--accent');snake.forEach(p=>x.fillRect(p[0]*S+1,p[1]*S+1,18,18));
+  document.getElementById('score').textContent=score;
+}
+function step(){
+  dir=manual?next:auto();
+  const h=[wrap(snake[0][0]+dir[0]),wrap(snake[0][1]+dir[1])];
+  if(hit(h[0],h[1])||snake.length>60){reset();return draw()}
+  snake.unshift(h);
+  if(h[0]===food[0]&&h[1]===food[1]){
+    score++;
+    do food=[Math.random()*N|0,Math.random()*N|0];while(hit(food[0],food[1]));
+  }else snake.pop();
+  draw();
+}
+const keys={ArrowUp:[0,-1],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowRight:[1,0]};
+c.addEventListener('keydown',e=>{if(keys[e.key]){e.preventDefault();steer(keys[e.key])}});
+c.addEventListener('pointerdown',e=>{c.focus();start=[e.clientX,e.clientY]});
+c.addEventListener('pointerup',e=>{
+  if(!start)return;
+  const a=e.clientX-start[0],b=e.clientY-start[1];
+  if(Math.max(Math.abs(a),Math.abs(b))>20)steer(Math.abs(a)>Math.abs(b)?[Math.sign(a),0]:[0,Math.sign(b)]);
+});
+draw();
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(step,160);
+else c.addEventListener('focus',()=>setInterval(step,200),{once:true});
+</script>
+</body>
+</html>
